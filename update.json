@@ -1,0 +1,6 @@
+{
+  "versionCode": 17,
+  "versionName": "2.6",
+  "notes": "Induláskori frissítésellenőrzés: az app jelzi, ha újabb verzió érhető el, és a letöltéshez megnyitja a GitHubot.",
+  "downloadUrl": "https://github.com/zadarch/formaban/releases"
+}
